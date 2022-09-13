@@ -1,6 +1,7 @@
 # Functional Requirement
 
 ID | Requirement | Priority | Comment
+--- | --- | --- | ---
 1 | Users should be able to login | High | None
 2 | Users should be able to create workout routines | High | None
 3 | Users should be able to edit workout routines | High | None
